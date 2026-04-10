@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liveentretenimento.com.br/sitemap.xml
